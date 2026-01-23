@@ -1,5 +1,8 @@
 pipeline{
   agent any
+  tools{
+    powershell 'DefaultWindows'
+  }
   stages{
     
     stage('Show abc.txt'){
