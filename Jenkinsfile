@@ -4,7 +4,7 @@ pipeline{
     
     stage('Show abc.txt'){
       steps{
-        bat 'type abc.txt'
+        powershell 'get-Content abc.txt'
       }
     }
   }
