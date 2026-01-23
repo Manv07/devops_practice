@@ -4,7 +4,7 @@ pipeline{
     
     stage('Show abc.txt'){
       steps{
-        sh 'cat abc.txt'
+        bat 'type abc.txt'
       }
     }
   }
