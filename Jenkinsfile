@@ -5,7 +5,7 @@ pipeline{
     
     stage('Show abc.txt'){
       steps{
-        powershell 'get-Content abc.txt'
+        powershell 'Get-Content abc.txt'
       }
     }
   }
